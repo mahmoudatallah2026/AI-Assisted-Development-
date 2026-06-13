@@ -1,0 +1,134 @@
+/* style.css - Modern, glassmorphism, responsive UI for AI Study Planner */
+/* Global reset and typography */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 2rem;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+}
+.title {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Form styling */
+.plan-form {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+.form-group label {
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+.form-group input,
+.form-group select {
+  padding: 0.6rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  font-size: 1rem;
+}
+.form-group input::placeholder,
+.form-group select {
+  color: #ddd;
+}
+.form-group input:focus,
+.form-group select:focus {
+  outline: 2px solid #6c63ff;
+}
+
+.button-group {
+  display: flex;
+  gap: 0.8rem;
+  justify-content: flex-end;
+}
+.btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.1s ease;
+}
+.btn:active { transform: scale(0.97); }
+.generate-btn { background: #6c63ff; color: #fff; }
+.clear-btn { background: #ff6b6b; color: #fff; }
+.generate-btn:hover, .clear-btn:hover { opacity: 0.9; }
+
+.error-msg {
+  color: #ff6b6b;
+  font-weight: 500;
+  margin-top: 0.4rem;
+}
+
+/* Output cards */
+.output-section {
+  display: grid;
+  gap: 1rem;
+}
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.card-content {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .title { font-size: 1.6rem; }
+  .plan-form { padding: 1rem; }
+}

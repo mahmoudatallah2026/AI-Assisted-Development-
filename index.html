@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Study Planner App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="header">
+        <h1 class="title">مخطط الدراسة الذكي</h1>
+    </header>
+    <main class="container">
+        <section class="input-section">
+            <form id="planForm" class="plan-form">
+                <div class="form-group">
+                    <label for="subject">اسم المادة</label>
+                    <input type="text" id="subject" name="subject" placeholder="مثال: الرياضيات" required />
+                </div>
+                <div class="form-group">
+                    <label for="days">عدد أيام الدراسة</label>
+                    <input type="number" id="days" name="days" min="1" placeholder="مثال: 7" required />
+                </div>
+                <div class="form-group">
+                    <label for="difficulty">مستوى الصعوبة</label>
+                    <select id="difficulty" name="difficulty" required>
+                        <option value="Easy">سهل</option>
+                        <option value="Medium">متوسط</option>
+                        <option value="Hard">صعب</option>
+                    </select>
+                </div>
+                <div class="button-group">
+                    <button type="submit" class="btn generate-btn">إنشاء الخطة</button>
+                    <button type="reset" class="btn clear-btn">مسح</button>
+                </div>
+                <p id="errorMsg" class="error-msg" role="alert" aria-live="assertive"></p>
+            </form>
+        </section>
+        <section id="planOutput" class="output-section"></section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
